@@ -1,5 +1,5 @@
-from app.models import Message, Role, SkillCategory
-from app.skills.router import classify, switch_skill
+from src.models import Message, Role, SkillCategory
+from src.skills.router import classify, switch_skill
 
 
 def test_classify_routes_by_keyword():

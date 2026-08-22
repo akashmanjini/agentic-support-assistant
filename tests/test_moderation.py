@@ -1,4 +1,4 @@
-from app.moderation import redact_output, screen_input
+from src.moderation import redact_output, screen_input
 
 
 def test_screen_input_blocks_prompt_injection():

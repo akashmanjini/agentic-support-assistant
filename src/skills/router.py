@@ -11,9 +11,9 @@ from __future__ import annotations
 
 import re
 
-from app.models import Message, Role, SkillCategory
-from app.skills import api_skill, reports, sftp, statements
-from app.skills.base import Skill
+from src.models import Message, Role, SkillCategory
+from src.skills import api_skill, reports, sftp, statements
+from src.skills.base import Skill
 
 _REGISTRY: dict[SkillCategory, Skill] = {
     SkillCategory.REPORTS: reports.SKILL,

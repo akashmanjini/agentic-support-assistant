@@ -11,7 +11,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 
-from app.models import ToolCall
+from src.models import ToolCall
 
 IDENTITY_BEARING_TOOLS = {
     "lookup_account",

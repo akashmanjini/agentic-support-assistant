@@ -1,5 +1,5 @@
-from app.models import SkillCategory
-from app.skills.base import Skill
+from src.models import SkillCategory
+from src.skills.base import Skill
 
 INSTRUCTIONS = """You are handling SFTP inquiries. Help the user with credential
 resets, host-key changes, or failed file transfers on the batch SFTP endpoint."""

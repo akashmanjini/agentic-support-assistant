@@ -43,7 +43,7 @@ resolution, and Bedrock prompt caching.
 python -m venv .venv
 source .venv/bin/activate   # or .venv\Scripts\activate on Windows
 pip install -r requirements.txt
-uvicorn app.main:app --reload
+uvicorn src.main:app --reload
 ```
 
 No AWS or Postgres account is required to explore the code and run the test suite —

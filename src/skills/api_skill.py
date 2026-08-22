@@ -1,5 +1,5 @@
-from app.models import SkillCategory
-from app.skills.base import Skill
+from src.models import SkillCategory
+from src.skills.base import Skill
 
 INSTRUCTIONS = """You are handling API integration inquiries. Help the developer
 diagnose auth errors, rate limits, or malformed requests against the public API.

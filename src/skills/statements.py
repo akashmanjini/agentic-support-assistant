@@ -1,5 +1,5 @@
-from app.models import SkillCategory
-from app.skills.base import Skill
+from src.models import SkillCategory
+from src.skills.base import Skill
 
 INSTRUCTIONS = """You are handling STATEMENTS inquiries. Help the user locate a
 billing statement, explain a line item, or resend a copy. Verify the account

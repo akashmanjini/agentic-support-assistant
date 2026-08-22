@@ -8,12 +8,12 @@ becomes a working Bedrock-backed agent.
 """
 from __future__ import annotations
 
-from app.identity import resolve_identity
-from app.models import AgentReply, IncomingMessage, Message, Role
-from app.moderation import redact_output, screen_input
-from app.prompt_cache import build_system_blocks
-from app.session_store import SessionStore
-from app.skills.router import classify, switch_skill
+from src.identity import resolve_identity
+from src.models import AgentReply, IncomingMessage, Message, Role
+from src.moderation import redact_output, screen_input
+from src.prompt_cache import build_system_blocks
+from src.session_store import SessionStore
+from src.skills.router import classify, switch_skill
 
 BASE_SYSTEM_PROMPT = (
     "You are a Tier-1 support assistant. Be concise, verify identity before "

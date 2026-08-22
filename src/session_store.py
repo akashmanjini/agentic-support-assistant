@@ -9,8 +9,8 @@ import json
 import os
 from pathlib import Path
 
-from app.config import settings
-from app.models import Message, SessionState
+from src.config import settings
+from src.models import Message, SessionState
 
 LOCAL_DIR = Path("local_sessions")
 

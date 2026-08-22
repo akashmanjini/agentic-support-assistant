@@ -1,7 +1,7 @@
 from fastapi import FastAPI
 
-from app.agent import handle_message
-from app.models import AgentReply, IncomingMessage
+from src.agent import handle_message
+from src.models import AgentReply, IncomingMessage
 
 app = FastAPI(title="Agentic Support Assistant")
 

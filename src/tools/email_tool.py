@@ -9,8 +9,8 @@ from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass
 from itertools import count
 
-from app.config import settings
-from app.db import advisory_lock
+from src.config import settings
+from src.db import advisory_lock
 
 _LOCK_NAMESPACE = "email_reference_number"
 _local_counter = count(1000)  # used only when no DATABASE_URL is configured

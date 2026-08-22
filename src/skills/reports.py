@@ -1,5 +1,5 @@
-from app.models import SkillCategory
-from app.skills.base import Skill
+from src.models import SkillCategory
+from src.skills.base import Skill
 
 INSTRUCTIONS = """You are handling REPORTS inquiries. Help the user find, schedule,
 or troubleshoot delivery of account/transaction reports. Ask for the report type

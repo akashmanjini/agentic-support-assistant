@@ -5,7 +5,7 @@ from contextlib import contextmanager
 from sqlalchemy import create_engine, text
 from sqlalchemy.engine import Engine
 
-from app.config import settings
+from src.config import settings
 
 _engine: Engine | None = None
 
